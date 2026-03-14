@@ -15,6 +15,7 @@ KIP는 대화 중 발생하는 "나중에 해야지" 류의 의도를 자동으�
 - [[Condition-Types]] — ⊕ ⚑ → 🔥 조건 타입 설명
 - [[Capture-Rules]] — 캡처 트리거 & 알고리즘
 - [[Display-Formats]] — 표시 형식 (v1.1 원문 복원 포함)
+- [[Session-Persistence]] — .kip.json 세션 영속성 (v1.2)
 - [[Design-Philosophy]] — 설계 철학 & 토큰 예산
 - [[FAQ]] — 자주 묻는 질문
 - [[Changelog]] — 버전별 변경사항
